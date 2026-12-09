@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Walaa Salah | Full Stack Developer</title>
+    <meta name="description" content="Walaa Salah is a Full Stack Developer. She builds APIs and databases with ASP.NET Core and SQL Server, and user interfaces with React and Next.js." />
+    <meta name="author" content="Walaa Salah" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Walaa Salah | Full Stack Developer" />
+    <meta property="og:description" content="Full stack web development with ASP.NET Core, SQL Server, React and Next.js." />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f4bd8'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='700' text-anchor='middle' fill='white'%3EWS%3C/text%3E%3C/svg%3E" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          var theme = saved === 'light' || saved === 'dark' ? saved : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          document.documentElement.dataset.theme = theme;
+        } catch (e) {
+          document.documentElement.dataset.theme = 'light';
+        }
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Walaa Salah",
+        "jobTitle": "Full Stack Developer",
+        "worksFor": { "@type": "Organization", "name": "Informatique for Education Software" },
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "Assiut University" }
+        ],
+        "telephone": "+201023576216",
+        "knowsAbout": ["C#", "ASP.NET Core", "ASP.NET Web Forms", "SQL Server", "React", "Next.js"],
+        "sameAs": [
+          "https://www.linkedin.com/in/walaa-salah-a4720810a/",
+          "https://github.com/walaasalah"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Walaa Salah is a Full Stack Developer. Enable JavaScript to view this portfolio, or email walaasalah822@gmail.com.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
