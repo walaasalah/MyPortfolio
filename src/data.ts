@@ -5,7 +5,7 @@
   phone: '01023576216',
   phoneIntl: '+201023576216',
   phoneDisplay: '010 2357 6216',
-  linkedIn: 'https://www.linkedin.com/in/walaa-salah-a4720810a/',
+  linkedIn: 'https://www.linkedin.com/in/walaa-salah-a4720810a?utm_source=share_via&utm_content=profile&utm_medium=member_ios',
   github: 'https://github.com/walaasalah',
 };
 
