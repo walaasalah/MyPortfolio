@@ -228,7 +228,7 @@ function App() {
               </p>
               <div className="actions">
                 <a className="button primary" href="#projects">See my projects</a>
-                <a className="button" href={import.meta.env.BASE_URL + 'Walaa-Salah-CV.pdf'} download>Download CV</a>
+                <a className="button" href={import.meta.env.BASE_URL + 'Walaa-Salah-Abbas-CV.pdf'} download>Download CV</a>
                 <a className="button" href={'mailto:' + profile.email}>Email me</a>
               </div>
             </div>
